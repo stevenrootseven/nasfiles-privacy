@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy — NAS Files / Politique de confidentialité — NAS Files</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.6em; }
+  h2 { font-size: 1.2em; margin-top: 2em; }
+  .updated { color: #666; font-size: 0.9em; }
+  .lang-switch { margin-bottom: 2em; }
+  .lang-switch a { margin-right: 12px; }
+  hr { margin: 3em 0; border: none; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch"><a href="#en">English</a> | <a href="#fr">Français</a></div>
+
+<a id="en"></a>
+<h1>Privacy Policy — NAS Files</h1>
+<p class="updated">Last updated: July 18, 2026</p>
+
+<p>NAS Files is a file manager app that connects to your own Synology NAS (and, optionally, to
+cloud storage providers and local device folders you choose). This page explains what data the
+app handles and how.</p>
+
+<h2>General principle: no server, no account of ours</h2>
+<p>NAS Files has no server operated by the developer, no user account with the developer, and does
+not transmit any data to the developer. The app is a client that connects directly from your phone
+to destinations you configure yourself: your own Synology NAS, folders on your device, and/or
+cloud storage accounts you already have.</p>
+
+<h2>Data handled and how it's used</h2>
+
+<h3>NAS connection credentials</h3>
+<p>The hostname, port, username and password you enter to connect to your Synology NAS are stored
+encrypted on your device only (AES-256, via Android's EncryptedSharedPreferences /
+Jetpack Security library). They are never transmitted anywhere except directly to the NAS you
+configured, exactly as when you'd log into that NAS from a web browser.</p>
+
+<h3>Files and folders</h3>
+<p>The app reads and writes files only on the NAS you connect to and, if you grant the relevant
+permission, on your device's local storage — to let you browse, copy, move, rename or delete files
+across those locations. No file content or filename is sent to the developer or to any third party
+other than the destination you explicitly chose (your NAS, or a cloud provider you picked via
+Android's own file picker — see below).</p>
+
+<h3>Local device storage access</h3>
+<p>To let you browse folders on your phone (e.g. Downloads, DCIM), the app may request either a
+specific folder via Android's Storage Access Framework, or the "All files access" permission
+(MANAGE_EXTERNAL_STORAGE). Both are used solely to read and manage files stored locally on your own
+device; nothing is uploaded automatically or transmitted to the developer.</p>
+
+<h3>Cloud storage providers (Google Drive, pCloud, etc.)</h3>
+<p>If you choose to connect a cloud storage folder, this happens entirely through Android's own
+document picker (Storage Access Framework). NAS Files never sees or stores your cloud provider
+credentials — authentication and access are handled by that provider's own app and by Android
+itself, governed by that provider's own privacy policy.</p>
+
+<h3>File preview / opening with other apps</h3>
+<p>When you open a file for preview, it may be shared with another app installed on your device
+(e.g. a PDF or image viewer) via Android's standard file-sharing mechanism. This is a local,
+on-device action controlled by you and by Android — no data leaves your device to the developer
+through this feature.</p>
+
+<h2>Data sharing with third parties</h2>
+<p>NAS Files does not share any data with third parties for advertising or commercial purposes, and
+contains no analytics, advertising, or tracking libraries. The only network connections the app
+makes are the ones you configure yourself: to your own NAS, and — only if you explicitly connect
+one — to a cloud storage provider through Android's file picker.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Your saved connection settings (NAS credentials, remembered folder locations) remain on your
+device until you clear them in the app's settings or uninstall the app, which erases all locally
+stored app data. Files themselves live on your NAS, your device, or your cloud provider — deleting
+them there follows the normal rules of that storage location.</p>
+
+<h2>Children</h2>
+<p>This app is not directed at children and does not knowingly collect any data from them.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy is updated, the date at the top of this page will be updated accordingly.</p>
+
+<h2>Contact</h2>
+<p>For any question about this policy, you can write to:
+<a href="mailto:stevenrootseven@gmail.com">stevenrootseven@gmail.com</a></p>
+
+<hr>
+
+<a id="fr"></a>
+<h1>Politique de confidentialité — NAS Files</h1>
+<p class="updated">Dernière mise à jour : 18 juillet 2026</p>
+
+<p>NAS Files est une application de gestion de fichiers qui se connecte à votre propre NAS
+Synology (et, si vous le souhaitez, à des fournisseurs de stockage infonuagique et à des dossiers
+locaux de votre appareil que vous choisissez vous-même). Cette page explique quelles données
+l'application traite et comment.</p>
+
+<h2>Principe général : aucun serveur, aucun compte chez nous</h2>
+<p>NAS Files ne dispose d'aucun serveur exploité par le développeur, d'aucun compte utilisateur
+chez le développeur, et ne transmet aucune donnée au développeur. L'application est un client qui
+se connecte directement depuis votre téléphone vers des destinations que vous configurez
+vous-même : votre propre NAS Synology, des dossiers de votre appareil, et/ou des comptes de
+stockage infonuagique que vous possédez déjà.</p>
+
+<h2>Données traitées et leur usage</h2>
+
+<h3>Identifiants de connexion au NAS</h3>
+<p>Le nom d'hôte, le port, le nom d'utilisateur et le mot de passe que vous saisissez pour vous
+connecter à votre NAS Synology sont stockés chiffrés uniquement sur votre appareil (AES-256, via
+EncryptedSharedPreferences / la bibliothèque Jetpack Security d'Android). Ils ne sont jamais
+transmis ailleurs qu'au NAS que vous avez configuré, exactement comme si vous vous connectiez à ce
+NAS depuis un navigateur web.</p>
+
+<h3>Fichiers et dossiers</h3>
+<p>L'application lit et écrit des fichiers uniquement sur le NAS auquel vous vous connectez et, si
+vous accordez la permission correspondante, sur le stockage local de votre appareil — afin de vous
+permettre de parcourir, copier, déplacer, renommer ou supprimer des fichiers entre ces
+emplacements. Aucun contenu de fichier ni nom de fichier n'est envoyé au développeur ni à un tiers,
+sauf la destination que vous avez explicitement choisie (votre NAS, ou un fournisseur infonuagique
+sélectionné via le sélecteur de fichiers propre à Android — voir ci-dessous).</p>
+
+<h3>Accès au stockage local de l'appareil</h3>
+<p>Pour vous permettre de parcourir des dossiers de votre téléphone (ex. Téléchargements, DCIM),
+l'application peut demander soit un dossier précis via le Storage Access Framework d'Android, soit
+la permission « Accès à tous les fichiers » (MANAGE_EXTERNAL_STORAGE). Les deux servent uniquement
+à lire et gérer des fichiers stockés localement sur votre propre appareil ; rien n'est téléversé
+automatiquement ni transmis au développeur.</p>
+
+<h3>Fournisseurs de stockage infonuagique (Google Drive, pCloud, etc.)</h3>
+<p>Si vous choisissez de connecter un dossier de stockage infonuagique, cela se fait entièrement
+via le sélecteur de documents propre à Android (Storage Access Framework). NAS Files ne voit ni ne
+stocke jamais vos identifiants de connexion à ce fournisseur — l'authentification et l'accès sont
+gérés par l'application de ce fournisseur et par Android lui-même, régis par la politique de
+confidentialité propre à ce fournisseur.</p>
+
+<h3>Aperçu de fichiers / ouverture avec d'autres applications</h3>
+<p>Lorsque vous ouvrez un fichier en aperçu, celui-ci peut être partagé avec une autre application
+installée sur votre appareil (ex. une visionneuse PDF ou image) via le mécanisme de partage
+standard d'Android. Il s'agit d'une action locale, sur l'appareil, contrôlée par vous et par
+Android — aucune donnée ne quitte votre appareil vers le développeur via cette fonctionnalité.</p>
+
+<h2>Partage de données avec des tiers</h2>
+<p>NAS Files ne partage aucune donnée avec des tiers à des fins publicitaires ou commerciales, et
+ne contient aucune bibliothèque d'analytique, de publicité ou de suivi. Les seules connexions
+réseau effectuées par l'application sont celles que vous configurez vous-même : vers votre propre
+NAS, et — uniquement si vous en connectez un explicitement — vers un fournisseur de stockage
+infonuagique via le sélecteur de fichiers d'Android.</p>
+
+<h2>Conservation et suppression des données</h2>
+<p>Vos paramètres de connexion enregistrés (identifiants NAS, emplacements de dossiers mémorisés)
+restent sur votre appareil jusqu'à ce que vous les effaciez dans les paramètres de l'application ou
+que vous désinstalliez l'application, ce qui efface toutes les données locales de l'application.
+Les fichiers eux-mêmes résident sur votre NAS, votre appareil ou votre fournisseur infonuagique —
+les supprimer à cet endroit suit les règles normales de cet emplacement de stockage.</p>
+
+<h2>Enfants</h2>
+<p>Cette application n'est pas destinée aux enfants et ne collecte sciemment aucune donnée les
+concernant.</p>
+
+<h2>Modifications de cette politique</h2>
+<p>Si cette politique est mise à jour, la date en haut de cette page sera modifiée en
+conséquence.</p>
+
+<h2>Contact</h2>
+<p>Pour toute question concernant cette politique, vous pouvez écrire à :
+<a href="mailto:stevenrootseven@gmail.com">stevenrootseven@gmail.com</a></p>
+
+</body>
+</html>
